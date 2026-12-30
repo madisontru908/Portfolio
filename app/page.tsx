@@ -1,4 +1,11 @@
+import Hero from "@/components/Hero";
+import Projects from "@/components/Projects";
 
 export default function Home() {
-  return <h1>Welcome to my Portfolio!</h1>
+  return (
+    <main>
+      <Hero />
+      <Projects />
+    </main>
+  );
 }
